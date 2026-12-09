@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "trioguild",
+	"version": "${version}",
+	"name": "TrioGuild",
+	"description": "Server-side-only co-op guild, bounties, safe prank gadgets, themed mini-bosses, and random world events for small friend groups.",
+	"authors": [
+		"TrioGuild Team"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.trioguild.TrioGuildMod"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.0",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
